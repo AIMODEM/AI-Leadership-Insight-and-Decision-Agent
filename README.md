@@ -40,14 +40,14 @@ Unlike standard AI chatbots that simply look up text, this agent follows a sophi
 2. Smart Intent Routing: The agent analyzes your query. If you’re just saying "Hello," it responds directly. If you’re asking for data, it triggers a deep-dive research pipeline.
 
 3. High-Precision Research: * Query Expansion: It rewrites your question into multiple variations to find the best possible information.
-        - Hybrid Search: It searches the document database using both "Keyword matching" (for specific numbers) and "Semantic meaning" (for abstract concepts).
+        Hybrid Search: It searches the document database using both "Keyword matching" (for specific numbers) and "Semantic meaning" (for abstract concepts).
 
-        - Reranking: It takes the top results and re-evaluates them to pick only the most relevant pieces of information.
+        Reranking: It takes the top results and re-evaluates them to pick only the most relevant pieces of information.
 
 4. Self-Correction Loop (Self-RAG): Before you ever see an answer, a "Verifier" node checks the output for two things:
-        - Is it Hallucinated? It cross-references the answer against the source documents. If the AI made up a number, it's sent back to try again.
+        Is it Hallucinated? It cross-references the answer against the source documents. If the AI made up a number, it's sent back to try again.
 
-        - Is it Relevant? It ensures the answer actually addresses your specific question.
+        Is it Relevant? It ensures the answer actually addresses your specific question.
 
 5. Strategic Synthesis (Task 2): For complex "should we" questions, the agent evolves. It performs an automated SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) and provides a Strategic Recommendation with a confidence score, just like a human consultant would.
 

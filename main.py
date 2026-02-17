@@ -10,7 +10,7 @@ from leadership_agent import LeadershipAgent
 def run_leadership_system():
     # 1. Initialize Ingestion (Only happens once or loads from disk)
     # Ensure you have a folder named 'company_docs' with your PDFs
-    manager = DocumentManager(folder_path="./company_docs - Copy")
+    manager = DocumentManager(folder_path="./company_docs")
     retriever = manager.get_retriever()
 
     # 2. Initialize the Agent
